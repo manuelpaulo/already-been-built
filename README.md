@@ -6,7 +6,7 @@
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 ![works with](https://img.shields.io/badge/works%20with-Claude%20Code%20·%20Codex%20·%20Cursor%20·%20Gemini%20CLI%20·%20OpenCode-8a63d2)
 
-**Check what already exists before your agent builds it.**
+**Does your project idea already exist? Find out before your agent builds it.**
 
 An agent skill for Claude Code, Codex, Cursor, Gemini CLI and OpenCode. Before
 you (or your agent) spend a day building something, it searches GitHub,

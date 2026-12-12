@@ -7,8 +7,8 @@
     {
       "name": "prior-art",
       "source": "./",
-      "description": "Check what already exists before your agent builds it."
+      "description": "Does your project idea already exist? Find out before your agent builds it."
     }
   ],
-  "description": "Check what already exists before your agent builds it: GitHub, GitHub Trending, Hacker News and npm, with a verdict."
+  "description": "Does your project idea already exist? Find out before your agent builds it: GitHub, GitHub Trending, Hacker News and npm, with a verdict."
 }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""prior-art: check what already exists before your agent builds it.
+"""prior-art: does your project idea already exist? Find out before your agent builds it.
 
 Zero dependencies. Python 3.8+. Reads public data only:
   - GitHub search API (supply: who already built this?)

@@ -1,7 +1,7 @@
 {
   "name": "prior-art",
   "version": "0.1.0",
-  "description": "Check what already exists before your agent builds it. GitHub, GitHub Trending, Hacker News and npm, with a verdict.",
+  "description": "Does your project idea already exist? Find out before your agent builds it. GitHub, GitHub Trending, Hacker News and npm, with a verdict.",
   "author": { "name": "manuelpaulo" },
   "homepage": "https://github.com/manuelpaulo/prior-art",
   "repository": "https://github.com/manuelpaulo/prior-art",

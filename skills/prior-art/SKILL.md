@@ -1,6 +1,6 @@
 ---
 name: prior-art
-description: Check what already exists before building something new. Use before starting any new project, library, CLI, app, agent skill or MCP server, and whenever the user asks "does this exist?", "is this a good idea?", "what should I build?", "find me a gap", "will this get stars?" or "what's trending on GitHub?". Searches GitHub, GitHub Trending, Hacker News and npm, then gives a verdict with evidence.
+description: Check whether a project idea already exists before building it. Use before starting any new project, library, CLI, app, agent skill or MCP server, and whenever the user asks "does this exist?", "is this a good idea?", "what should I build?", "find me a gap", "will this get stars?" or "what's trending on GitHub?". Searches GitHub, GitHub Trending, Hacker News and npm, then gives a verdict with evidence.
 ---
 
 # prior-art
