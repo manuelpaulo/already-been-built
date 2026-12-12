@@ -1,0 +1,31 @@
+{
+ "objects": [
+  {
+   "package": {
+    "name": "slop-lint",
+    "description": "Find AI slop in text",
+    "links": {
+     "npm": "https://www.npmjs.com/package/slop-lint"
+    }
+   }
+  },
+  {
+   "package": {
+    "name": "humanize-text",
+    "description": "Make text sound human",
+    "links": {
+     "npm": "https://www.npmjs.com/package/humanize-text"
+    }
+   }
+  },
+  {
+   "package": {
+    "name": "no-delve",
+    "description": "Bans the word delve",
+    "links": {
+     "npm": "https://www.npmjs.com/package/no-delve"
+    }
+   }
+  }
+ ]
+}

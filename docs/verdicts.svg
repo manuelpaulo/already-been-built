@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="720" height="520" rx="14" fill="#0d1117"/>
+<text x="30" y="40" fill="#e6edf3" font-size="20" font-weight="700">The verdict matrix</text>
+<rect x="114" y="74" width="272" height="172" rx="10" fill="#1f6f43"/>
+<text x="250.0" y="160.0" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">BUILD</text>
+<text x="250.0" y="184.0" fill="#e6edf3" font-size="13" text-anchor="middle">Demand, no owner</text>
+<rect x="394" y="74" width="272" height="172" rx="10" fill="#8a5a00"/>
+<text x="530.0" y="160.0" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">DIFFERENTIATE</text>
+<text x="530.0" y="184.0" fill="#e6edf3" font-size="13" text-anchor="middle">Demand + incumbents</text>
+<rect x="114" y="254" width="272" height="172" rx="10" fill="#1f4a7a"/>
+<text x="250.0" y="340.0" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">VALIDATE FIRST</text>
+<text x="250.0" y="364.0" fill="#e6edf3" font-size="13" text-anchor="middle">Empty and quiet</text>
+<rect x="394" y="254" width="272" height="172" rx="10" fill="#7a2530"/>
+<text x="530.0" y="340.0" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">SKIP / USE EXISTING</text>
+<text x="530.0" y="364.0" fill="#e6edf3" font-size="13" text-anchor="middle">Crowded and quiet</text>
+<text x="530.0" y="212.0" fill="#fff1c7" font-size="12" text-anchor="middle">+ new entrants → RIDE THE WAVE</text>
+<text x="390" y="464" fill="#9aa4b2" font-size="14" text-anchor="middle">Supply: how crowded GitHub is  →</text>
+<text x="110" y="464" fill="#9aa4b2" font-size="12" text-anchor="middle">low</text><text x="670" y="464" fill="#9aa4b2" font-size="12" text-anchor="middle">high</text>
+<text transform="translate(60,250) rotate(-90)" fill="#9aa4b2" font-size="14" text-anchor="middle">Demand: did people care?  →</text>
+<text x="90" y="90" fill="#9aa4b2" font-size="12" text-anchor="end">high</text><text x="90" y="422" fill="#9aa4b2" font-size="12" text-anchor="end">low</text>
+</svg>
