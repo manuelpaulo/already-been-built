@@ -17,7 +17,7 @@ verdict, not as a guarantee.
   a before/after, a card people screenshot.
 - **Timing.** Year-end recaps in December, new-model tooling in the week a
   model ships, local inference when a new GPU lands. A crowded space with
-  fresh entrants (prior-art's "trending now") is a wave you can ride.
+  fresh entrants (already-been-built's "trending now") is a wave you can ride.
 
 ## The repo
 

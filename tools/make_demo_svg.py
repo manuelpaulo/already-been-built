@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Turn a real `prior_art.py check --json` result into docs/demo.svg.
+"""Turn a real `already_been_built.py check --json` result into docs/demo.svg.
 
-    python3 skills/prior-art/scripts/prior_art.py check "ai slop writing skill" \
+    python3 skills/already-been-built/scripts/already_been_built.py check "ai slop writing skill" \
         --also "remove ai tells" --json > /tmp/check.json
     python3 tools/make_demo_svg.py /tmp/check.json docs/demo.svg
 
@@ -22,7 +22,7 @@ def k(n):
 
 def build(r, sample=False):
     s, d = r["supply"], r["demand"]
-    cmd = 'prior-art check "%s"' % r["queries"][0]
+    cmd = 'already-been-built check "%s"' % r["queries"][0]
     if len(r["queries"]) > 1:
         cmd += " --also " + " ".join('"%s"' % q for q in r["queries"][1:])
     lines = [("cmd", cmd), (None, ""), ("v", "Verdict: " + r["verdict"])]
@@ -46,7 +46,7 @@ def build(r, sample=False):
 
     W, lh, top = 860, 22, 58
     H = top + lh * len(lines) + 30
-    title = "prior-art · sample data" if sample else "prior-art · " + r["checked_at"]
+    title = "already-been-built · sample data" if sample else "already-been-built · " + r["checked_at"]
     o = ['<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d" '
          'font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14">' % (W, H, W, H),
          '<rect width="%d" height="%d" rx="12" fill="#0d1117"/>' % (W, H),

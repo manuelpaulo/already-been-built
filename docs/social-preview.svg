@@ -1,16 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">
 <rect width="1280" height="640" fill="#0d1117"/>
 <rect x="0" y="0" width="1280" height="8" fill="#f0b429"/>
-<text x="90" y="230" fill="#e6edf3" font-size="96" font-weight="800">prior-art</text>
-<text x="90" y="300" fill="#9aa4b2" font-size="34">Does your project idea already exist?</text>
-<text x="90" y="346" fill="#9aa4b2" font-size="34">Find out before your agent builds it.</text>
-<rect x="90" y="410" width="650" height="64" rx="12" fill="#161b22" stroke="#30363d"/>
-<text x="114" y="452" fill="#7bd88f" font-size="26" font-family="ui-monospace,Menlo,Consolas,monospace">$ npx skills add manuelpaulo/prior-art</text>
+<text x="90" y="196" fill="#e6edf3" font-size="72" font-weight="800">already-been-built</text>
+<text x="90" y="272" fill="#9aa4b2" font-size="36">Already been built?</text>
+<text x="90" y="318" fill="#9aa4b2" font-size="36">Don't reinvent the wheel:</text>
+<text x="90" y="364" fill="#9aa4b2" font-size="36">check before your agent builds it.</text>
+<rect x="90" y="410" width="780" height="64" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="114" y="452" fill="#7bd88f" font-size="26" font-family="ui-monospace,Menlo,Consolas,monospace">$ npx skills add manuelpaulo/already-been-built</text>
 <text x="90" y="560" fill="#6b7280" font-size="24">Claude Code · Codex · Cursor · Gemini CLI · OpenCode</text>
-<text x="820" y="170" fill="#ff6b6b" font-size="26" font-weight="700">Supply</text>
-<rect x="820" y="186" width="360" height="22" rx="6" fill="#21262d"/><rect x="820" y="186" width="334.8" height="22" rx="6" fill="#ff6b6b"/>
-<text x="820" y="270" fill="#7bd88f" font-size="26" font-weight="700">Demand</text>
-<rect x="820" y="286" width="360" height="22" rx="6" fill="#21262d"/><rect x="820" y="286" width="144.0" height="22" rx="6" fill="#7bd88f"/>
-<text x="820" y="380" fill="#f0b429" font-size="30" font-weight="800">Verdict:</text>
-<text x="820" y="420" fill="#e6edf3" font-size="30" font-weight="700">DIFFERENTIATE</text>
+<text x="880" y="270" fill="#ff6b6b" font-size="26" font-weight="700">Supply</text>
+<rect x="880" y="286" width="310" height="22" rx="6" fill="#21262d"/><rect x="880" y="286" width="288" height="22" rx="6" fill="#ff6b6b"/>
+<text x="880" y="356" fill="#7bd88f" font-size="26" font-weight="700">Demand</text>
+<rect x="880" y="372" width="310" height="22" rx="6" fill="#21262d"/><rect x="880" y="372" width="124" height="22" rx="6" fill="#7bd88f"/>
+<text x="880" y="450" fill="#f0b429" font-size="28" font-weight="800">Verdict:</text>
+<text x="880" y="488" fill="#e6edf3" font-size="28" font-weight="700">DIFFERENTIATE</text>
 </svg>

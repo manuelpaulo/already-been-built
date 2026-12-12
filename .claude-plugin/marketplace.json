@@ -1,14 +1,14 @@
 {
-  "name": "prior-art",
+  "name": "already-been-built",
   "owner": {
     "name": "manuelpaulo"
   },
   "plugins": [
     {
-      "name": "prior-art",
+      "name": "already-been-built",
       "source": "./",
-      "description": "Does your project idea already exist? Find out before your agent builds it."
+      "description": "Already been built? Don't reinvent the wheel: check before your agent builds it."
     }
   ],
-  "description": "Does your project idea already exist? Find out before your agent builds it: GitHub, GitHub Trending, Hacker News and npm, with a verdict."
+  "description": "Already been built? Don't reinvent the wheel: check before your agent builds it. GitHub, GitHub Trending, Hacker News and npm, with a verdict."
 }

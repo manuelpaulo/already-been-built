@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""prior-art: does your project idea already exist? Find out before your agent builds it.
+"""already-been-built: Already been built? Don't reinvent the wheel: check before your agent builds it.
 
 Zero dependencies. Python 3.8+. Reads public data only:
   - GitHub search API (supply: who already built this?)
@@ -8,9 +8,9 @@ Zero dependencies. Python 3.8+. Reads public data only:
   - npm registry (packages that already do it)
 
 Usage:
-  prior_art.py check "local llm router" --also "ollama proxy" "model gateway"
-  prior_art.py trending --since weekly --lang python
-  prior_art.py check "..." --json      # machine-readable, for agents
+  already_been_built.py check "local llm router" --also "ollama proxy" "model gateway"
+  already_been_built.py trending --since weekly --lang python
+  already_been_built.py check "..." --json      # machine-readable, for agents
 
 Set GITHUB_TOKEN (or have `gh` logged in) to lift the search rate limit
 from 10 to 30 requests a minute. Nothing is sent anywhere else.
@@ -31,8 +31,8 @@ import urllib.request
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 
-__version__ = "0.1.0"
-UA = "prior-art/" + __version__ + " (+https://github.com/manuelpaulo/prior-art)"
+__version__ = "0.2.0"
+UA = "already-been-built/" + __version__ + " (+https://github.com/manuelpaulo/already-been-built)"
 TIMEOUT = 20
 
 # ---------------------------------------------------------------- fetching
@@ -340,7 +340,7 @@ def render(r: dict, now: datetime | None = None) -> str:
     now = now or datetime.now(timezone.utc)
     s, d = r["supply"], r["demand"]
     L = []
-    L.append("# prior-art: %s" % r["idea"])
+    L.append("# already-been-built: %s" % r["idea"])
     L.append("")
     L.append("**Verdict: %s.** %s" % (r["verdict"], r["why"]))
     L.append("")
@@ -390,7 +390,7 @@ def render(r: dict, now: datetime | None = None) -> str:
         L.append("")
         L.append("> Partial result. " + " ".join(r["errors"]))
     L.append("")
-    L.append("_Checked %s with prior-art %s. Queries: %s._" % (
+    L.append("_Checked %s with already-been-built %s. Queries: %s._" % (
         r["checked_at"], __version__, ", ".join('"%s"' % q for q in r["queries"])))
     return "\n".join(L)
 
@@ -418,7 +418,7 @@ def _jsonable(o):
 
 
 def main(argv: list[str] | None = None) -> int:
-    p = argparse.ArgumentParser(prog="prior-art", description=__doc__.split("\n")[0])
+    p = argparse.ArgumentParser(prog="already-been-built", description=__doc__.split("\n")[0])
     p.add_argument("--version", action="version", version=__version__)
     sub = p.add_subparsers(dest="cmd", required=True)
 
@@ -445,7 +445,7 @@ def main(argv: list[str] | None = None) -> int:
             print(render_trending(repos, a.since))
         return 0
     except FetchError as e:
-        print("prior-art: " + str(e), file=sys.stderr)
+        print("already-been-built: " + str(e), file=sys.stderr)
         return 2
 
 

@@ -1,9 +1,9 @@
 ---
-name: prior-art
+name: already-been-built
 description: Check whether a project idea already exists before building it. Use before starting any new project, library, CLI, app, agent skill or MCP server, and whenever the user asks "does this exist?", "is this a good idea?", "what should I build?", "find me a gap", "will this get stars?" or "what's trending on GitHub?". Searches GitHub, GitHub Trending, Hacker News and npm, then gives a verdict with evidence.
 ---
 
-# prior-art
+# already-been-built
 
 You are about to spend hours building something. Spend one minute finding out
 whether it already exists, who owns the space, and whether anyone asked for it.
@@ -26,9 +26,9 @@ the user has said they are building it anyway (for learning, for fun, in-house).
 The script has no dependencies. It lives next to this file.
 
 ```bash
-python3 scripts/prior_art.py check "<idea in 3-6 words>" --also "<phrasing 2>" "<phrasing 3>"
-python3 scripts/prior_art.py trending --since weekly            # or daily, monthly
-python3 scripts/prior_art.py trending --since weekly --lang python
+python3 scripts/already_been_built.py check "<idea in 3-6 words>" --also "<phrasing 2>" "<phrasing 3>"
+python3 scripts/already_been_built.py trending --since weekly            # or daily, monthly
+python3 scripts/already_been_built.py trending --since weekly --lang python
 ```
 
 Add `--json` when you want to process the result yourself.

@@ -6,8 +6,8 @@ import unittest
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(__file__)
-sys.path.insert(0, os.path.join(HERE, "..", "skills", "prior-art", "scripts"))
-import prior_art as pa  # noqa: E402
+sys.path.insert(0, os.path.join(HERE, "..", "skills", "already-been-built", "scripts"))
+import already_been_built as pa  # noqa: E402
 
 FIX = os.path.join(HERE, "fixtures")
 NOW = datetime(2026, 12, 12, 9, 0, tzinfo=timezone.utc)

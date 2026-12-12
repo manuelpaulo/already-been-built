@@ -1,10 +1,19 @@
 {
-  "name": "prior-art",
-  "version": "0.1.0",
-  "description": "Does your project idea already exist? Find out before your agent builds it. GitHub, GitHub Trending, Hacker News and npm, with a verdict.",
-  "author": { "name": "manuelpaulo" },
-  "homepage": "https://github.com/manuelpaulo/prior-art",
-  "repository": "https://github.com/manuelpaulo/prior-art",
+  "name": "already-been-built",
+  "version": "0.2.0",
+  "description": "Already been built? Don't reinvent the wheel: check before your agent builds it. GitHub, GitHub Trending, Hacker News and npm, with a verdict.",
+  "author": {
+    "name": "manuelpaulo"
+  },
+  "homepage": "https://github.com/manuelpaulo/already-been-built",
+  "repository": "https://github.com/manuelpaulo/already-been-built",
   "license": "MIT",
-  "keywords": ["claude-code", "codex", "cursor", "agent-skills", "github-trending", "idea-validation"]
+  "keywords": [
+    "claude-code",
+    "codex",
+    "cursor",
+    "agent-skills",
+    "github-trending",
+    "idea-validation"
+  ]
 }
