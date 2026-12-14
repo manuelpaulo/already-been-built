@@ -20,8 +20,9 @@ nobody wanted.
 
 **What this repo does.** Before your assistant builds something, it searches
 GitHub, Hacker News and npm for you, counts how crowded the space is and
-whether people asked for it, and gives you a clear verdict: build it, build
-something different, or use what exists.
+whether people asked for it, and gives you a clear verdict: build it, check
+that people want it first, make it different or help an existing project, or
+skip it.
 
 **Who it is for.** Anyone with an idea who works with an AI assistant
 (Claude Code, Codex, Cursor and others). It does not decide for you; it shows
