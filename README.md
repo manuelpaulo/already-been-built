@@ -8,6 +8,27 @@
 
 **Already been built? Don't reinvent the wheel: check before your agent builds it.**
 
+## In plain words
+
+**The problem.** AI assistants make it easy to build things, so people
+build a lot, and often the same thing already exists many times over.
+Nobody checks first, because checking by hand is tedious.
+
+**Why it matters.** You lose a day (or more) building something that is
+already out there, maybe better and with users. Or you build something
+nobody wanted.
+
+**What this repo does.** Before your assistant builds something, it searches
+GitHub, Hacker News and npm for you, counts how crowded the space is and
+whether people asked for it, and gives you a clear verdict: build it, build
+something different, or use what exists.
+
+**Who it is for.** Anyone with an idea who works with an AI assistant
+(Claude Code, Codex, Cursor and others). It does not decide for you; it shows
+what is already there so you can decide quickly.
+
+## For developers
+
 An agent skill for Claude Code, Codex, Cursor, Gemini CLI and OpenCode. Before
 you (or your agent) spend a day building something, it searches GitHub,
 GitHub Trending, Hacker News and npm, scores how crowded the space is and
